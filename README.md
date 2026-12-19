@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b46,100:00ff9c&height=180&section=header&text=Vishal%20Jangir&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20(Cybersecurity)%20%7C%20Backend%20%26%20Systems%20Engineering&descAlignY=62&descSize=18" width="100%" alt="Banner" />
+<img src="./banner.svg" width="100%" alt="Banner" />
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
