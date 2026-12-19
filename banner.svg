@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="100%" height="180">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="60%" stop-color="#003b46" />
+      <stop offset="100%" stop-color="#00ff9c" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="180" rx="12" fill="url(#bg)" />
+  <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700">Vishal Jangir</text>
+  <text x="50%" y="68%" dominant-baseline="middle" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400">B.Tech CSE (Cybersecurity)  |  Backend &amp; Systems Engineering</text>
+</svg>
